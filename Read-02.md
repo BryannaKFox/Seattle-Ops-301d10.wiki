@@ -36,6 +36,8 @@ UDP is a bit faster because it doesn't require a connection protocol. It will ju
 * SMTP (Simple Mail Transfer Protocol) - TCP port 25: SMTP is used to send messages or emails through the internet. This communicates from server to server. 
 * HTTP (Hypertext Transfer Protocol) - TCP port 80: This is what you would use to communicate with the web server to access a website. 
 * HTTPS (Hypertext Transfer Protocol Secure) - TCP port 443: This is similar to HTTP, but this is a more secure way to communicate with the web server. 
+* RDP (Remote Desktop Protocol) - TCP port 3389: This allows you to connect and view another PC's desktop. 
+* Ping - There is no specific port that Ping would use to test network connectivity. Ping uses ICMP (Internet Control Message Protocol), Although ICMP runs on Port 1. 
 
 (Messer)
 
